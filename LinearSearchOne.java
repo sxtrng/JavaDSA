@@ -1,4 +1,4 @@
-class LinearSearchOne {
+public class LinearSearchOne {
 	public static void main(String[] args) {
 		
 		int[] elements = {2, 3, 4, 9, 6};
